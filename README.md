@@ -1,4 +1,4 @@
-# 👋 Bonjour, je suis Mohamed Bendjeddou
+# 👋 Bonjour, je suis Adam Abdelkrim Bendjeddou
 
 ## 🎓 Étudiant ingénieur
 
